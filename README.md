@@ -82,3 +82,7 @@ src_base/
     ├── base.html       # Plantilla base con Bootstrap 5
     └── index.html      # Directorio y formulario de estudiantes
 ```
+
+## Estrategia de ramificación
+
+Este repositorio utiliza **Trunk-Based Development**. `main` es la rama principal y los cambios se desarrollan en ramas cortas de trabajo. La integración a `main` se realiza mediante Pull Request y el pipeline de CI debe aprobar antes de integrar los cambios.
